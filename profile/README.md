@@ -3,7 +3,7 @@
 Membre :
 
 
-DarkRic : Hacker, developpeur et traducteur.
+DarkRic : Hacker, développeur et traducteur.
 
 A rejoint le 11/12/26.
 
