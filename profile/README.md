@@ -1,4 +1,9 @@
 ## Salut, nous sommes un groupe de passionnés de jeux vidéo.
+
+Membre :
+DarkRic
+Pinguinv11
+
 ## Hello, we are a group of video game enthusiasts.
 ## こんにちは、私たちはビデオゲーム愛好家のグループです。
 
