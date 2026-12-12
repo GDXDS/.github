@@ -2,7 +2,7 @@
 
 Membre :
 
-DarkRic : Hacker, devellopeur et traducteur.
+DarkRic : Hacker, developpeur et traducteur.
 A rejoint le 11/12/26.
 
 Pinguinv11 : Traducteur et testeur.
