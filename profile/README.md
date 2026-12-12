@@ -1,8 +1,12 @@
 ## Salut, nous sommes un groupe de passionnés de jeux vidéo.
 
 Membre :
-DarkRic
-Pinguinv11
+
+DarkRic : Hacker, devellopeur et traducteur.
+A rejoint le 11/12/26.
+
+Pinguinv11 : Traducteur et testeur.
+A rejoint le 12/12/26.
 
 ## Hello, we are a group of video game enthusiasts.
 ## こんにちは、私たちはビデオゲーム愛好家のグループです。
