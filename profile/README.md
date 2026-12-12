@@ -9,7 +9,20 @@ Pinguinv11 : Traducteur et testeur.
 A rejoint le 12/12/26.
 
 ## Hello, we are a group of video game enthusiasts.
+
+Member:
+
+DarkRic: Hacker, developer, and translator. Joined on 12/11/26.
+
+Pinguinv11: Translator and tester. Joined on 12/12/26.
+
 ## こんにちは、私たちはビデオゲーム愛好家のグループです。
+
+メンバー：
+
+DarkRic：ハッカー、開発者、翻訳者。26年12月11日に加入。
+
+Pinguinv11：翻訳者、テスター。26年12月12日に加入。
 
 <!--
 
